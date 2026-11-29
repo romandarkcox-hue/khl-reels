@@ -1,0 +1,68 @@
+{
+  "day": "2026-11-29",
+  "madeAt": "2026-11-29T09:02:21+03:00",
+  "model": {
+    "K": 14,
+    "HOME": 15,
+    "CARRY": 0.5
+  },
+  "predictions": [
+    {
+      "gameId": 902316,
+      "time": "14:00",
+      "home": {
+        "id": 24,
+        "name": "СКА",
+        "rating": 1468
+      },
+      "away": {
+        "id": 38,
+        "name": "Салават Юлаев",
+        "rating": 1492
+      },
+      "favorite": "away",
+      "prob": 0.51,
+      "confident": false,
+      "goals": 6.7,
+      "leagueGoals": 5.2
+    },
+    {
+      "gameId": 902317,
+      "time": "14:00",
+      "home": {
+        "id": 71,
+        "name": "Нефтехимик",
+        "rating": 1480
+      },
+      "away": {
+        "id": 198,
+        "name": "Барыс",
+        "rating": 1487
+      },
+      "favorite": "home",
+      "prob": 0.51,
+      "confident": false,
+      "goals": 6,
+      "leagueGoals": 5.2
+    },
+    {
+      "gameId": 902318,
+      "time": "17:00",
+      "home": {
+        "id": 56,
+        "name": "Северсталь",
+        "rating": 1523
+      },
+      "away": {
+        "id": 1,
+        "name": "Локомотив",
+        "rating": 1618
+      },
+      "favorite": "away",
+      "prob": 0.61,
+      "confident": true,
+      "goals": 4.2,
+      "leagueGoals": 5.2
+    }
+  ]
+}
