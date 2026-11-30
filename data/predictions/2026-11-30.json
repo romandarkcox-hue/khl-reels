@@ -1,0 +1,87 @@
+{
+  "day": "2026-11-30",
+  "madeAt": "2026-11-30T09:02:08+03:00",
+  "model": {
+    "K": 14,
+    "HOME": 15,
+    "CARRY": 0.5
+  },
+  "predictions": [
+    {
+      "gameId": 902321,
+      "time": "15:30",
+      "home": {
+        "id": 29,
+        "name": "Сибирь",
+        "rating": 1469
+      },
+      "away": {
+        "id": 37,
+        "name": "Металлург Мг",
+        "rating": 1595
+      },
+      "favorite": "away",
+      "prob": 0.66,
+      "confident": true,
+      "goals": 6.2,
+      "leagueGoals": 5.2
+    },
+    {
+      "gameId": 902319,
+      "time": "19:30",
+      "home": {
+        "id": 719,
+        "name": "Динамо М",
+        "rating": 1526
+      },
+      "away": {
+        "id": 26,
+        "name": "Торпедо",
+        "rating": 1529
+      },
+      "favorite": "home",
+      "prob": 0.52,
+      "confident": false,
+      "goals": 4.7,
+      "leagueGoals": 5.2
+    },
+    {
+      "gameId": 902320,
+      "time": "19:30",
+      "home": {
+        "id": 451,
+        "name": "ХК Сочи",
+        "rating": 1347
+      },
+      "away": {
+        "id": 418,
+        "name": "Адмирал",
+        "rating": 1425
+      },
+      "favorite": "away",
+      "prob": 0.59,
+      "confident": false,
+      "goals": 5.8,
+      "leagueGoals": 5.2
+    },
+    {
+      "gameId": 902322,
+      "time": "19:30",
+      "home": {
+        "id": 2,
+        "name": "ЦСКА",
+        "rating": 1636
+      },
+      "away": {
+        "id": 568,
+        "name": "Драконы",
+        "rating": 1431
+      },
+      "favorite": "home",
+      "prob": 0.78,
+      "confident": true,
+      "goals": 5.3,
+      "leagueGoals": 5.2
+    }
+  ]
+}
