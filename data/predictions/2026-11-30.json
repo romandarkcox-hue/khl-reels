@@ -24,7 +24,13 @@
       "prob": 0.66,
       "confident": true,
       "goals": 6.2,
-      "leagueGoals": 5.2
+      "leagueGoals": 5.2,
+      "score": {
+        "home": 5,
+        "away": 2,
+        "ots": null
+      },
+      "hit": false
     },
     {
       "gameId": 902319,
@@ -43,7 +49,13 @@
       "prob": 0.52,
       "confident": false,
       "goals": 4.7,
-      "leagueGoals": 5.2
+      "leagueGoals": 5.2,
+      "score": {
+        "home": 2,
+        "away": 1,
+        "ots": null
+      },
+      "hit": true
     },
     {
       "gameId": 902320,
@@ -62,7 +74,13 @@
       "prob": 0.59,
       "confident": false,
       "goals": 5.8,
-      "leagueGoals": 5.2
+      "leagueGoals": 5.2,
+      "score": {
+        "home": 1,
+        "away": 4,
+        "ots": null
+      },
+      "hit": true
     },
     {
       "gameId": 902322,
@@ -81,7 +99,14 @@
       "prob": 0.78,
       "confident": true,
       "goals": 5.3,
-      "leagueGoals": 5.2
+      "leagueGoals": 5.2,
+      "score": {
+        "home": 4,
+        "away": 5,
+        "ots": "OT"
+      },
+      "hit": false
     }
-  ]
+  ],
+  "checkedAt": "2026-11-30T22:22:25+03:00"
 }
