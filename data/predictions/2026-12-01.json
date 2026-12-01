@@ -1,0 +1,68 @@
+{
+  "day": "2026-12-01",
+  "madeAt": "2026-12-01T09:02:04+03:00",
+  "model": {
+    "K": 14,
+    "HOME": 15,
+    "CARRY": 0.5
+  },
+  "predictions": [
+    {
+      "gameId": 902324,
+      "time": "17:00",
+      "home": {
+        "id": 190,
+        "name": "Автомобилист",
+        "rating": 1541
+      },
+      "away": {
+        "id": 198,
+        "name": "Барыс",
+        "rating": 1476
+      },
+      "favorite": "home",
+      "prob": 0.61,
+      "confident": true,
+      "goals": 5.6,
+      "leagueGoals": 5.2
+    },
+    {
+      "gameId": 902325,
+      "time": "18:00",
+      "home": {
+        "id": 66,
+        "name": "Лада",
+        "rating": 1345
+      },
+      "away": {
+        "id": 25,
+        "name": "Трактор",
+        "rating": 1527
+      },
+      "favorite": "away",
+      "prob": 0.72,
+      "confident": true,
+      "goals": 5.2,
+      "leagueGoals": 5.2
+    },
+    {
+      "gameId": 902323,
+      "time": "19:00",
+      "home": {
+        "id": 53,
+        "name": "Ак Барс",
+        "rating": 1495
+      },
+      "away": {
+        "id": 38,
+        "name": "Салават Юлаев",
+        "rating": 1475
+      },
+      "favorite": "home",
+      "prob": 0.55,
+      "confident": false,
+      "goals": 5.8,
+      "leagueGoals": 5.2
+    }
+  ]
+}
