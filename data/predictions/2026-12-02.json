@@ -1,0 +1,125 @@
+{
+  "day": "2026-12-02",
+  "madeAt": "2026-12-02T03:31:05+03:00",
+  "model": {
+    "K": 14,
+    "HOME": 15,
+    "CARRY": 0.5
+  },
+  "predictions": [
+    {
+      "gameId": 902328,
+      "time": "16:30",
+      "home": {
+        "id": 34,
+        "name": "Авангард",
+        "rating": 1563
+      },
+      "away": {
+        "id": 7,
+        "name": "Спартак",
+        "rating": 1499
+      },
+      "favorite": "home",
+      "prob": 0.61,
+      "confident": true,
+      "goals": 4.9,
+      "leagueGoals": 5.2
+    },
+    {
+      "gameId": 902326,
+      "time": "19:00",
+      "home": {
+        "id": 1,
+        "name": "Локомотив",
+        "rating": 1608
+      },
+      "away": {
+        "id": 719,
+        "name": "Динамо М",
+        "rating": 1534
+      },
+      "favorite": "home",
+      "prob": 0.62,
+      "confident": true,
+      "goals": 4.2,
+      "leagueGoals": 5.2
+    },
+    {
+      "gameId": 902327,
+      "time": "19:00",
+      "home": {
+        "id": 71,
+        "name": "Нефтехимик",
+        "rating": 1491
+      },
+      "away": {
+        "id": 54,
+        "name": "Амур",
+        "rating": 1506
+      },
+      "favorite": "home",
+      "prob": 0.5,
+      "confident": false,
+      "goals": 4.7,
+      "leagueGoals": 5.2
+    },
+    {
+      "gameId": 902330,
+      "time": "19:10",
+      "home": {
+        "id": 207,
+        "name": "Динамо Мн",
+        "rating": 1498
+      },
+      "away": {
+        "id": 418,
+        "name": "Адмирал",
+        "rating": 1435
+      },
+      "favorite": "home",
+      "prob": 0.61,
+      "confident": true,
+      "goals": 5.8,
+      "leagueGoals": 5.2
+    },
+    {
+      "gameId": 902134,
+      "time": "19:30",
+      "home": {
+        "id": 26,
+        "name": "Торпедо",
+        "rating": 1521
+      },
+      "away": {
+        "id": 451,
+        "name": "ХК Сочи",
+        "rating": 1336
+      },
+      "favorite": "home",
+      "prob": 0.76,
+      "confident": true,
+      "goals": 5,
+      "leagueGoals": 5.2
+    },
+    {
+      "gameId": 902329,
+      "time": "19:30",
+      "home": {
+        "id": 2,
+        "name": "ЦСКА",
+        "rating": 1628
+      },
+      "away": {
+        "id": 56,
+        "name": "Северсталь",
+        "rating": 1534
+      },
+      "favorite": "home",
+      "prob": 0.65,
+      "confident": true,
+      "goals": 4.9,
+      "leagueGoals": 5.2
+    }
+  ]
+}
