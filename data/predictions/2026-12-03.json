@@ -24,7 +24,13 @@
       "prob": 0.52,
       "confident": false,
       "goals": 5.2,
-      "leagueGoals": 5.2
+      "leagueGoals": 5.2,
+      "score": {
+        "home": 2,
+        "away": 1,
+        "ots": null
+      },
+      "hit": true
     },
     {
       "gameId": 902332,
@@ -43,7 +49,14 @@
       "prob": 0.65,
       "confident": true,
       "goals": 7.2,
-      "leagueGoals": 5.2
+      "leagueGoals": 5.2,
+      "score": {
+        "home": 3,
+        "away": 2,
+        "ots": null
+      },
+      "hit": true
     }
-  ]
+  ],
+  "checkedAt": "2026-12-03T20:32:45+03:00"
 }
