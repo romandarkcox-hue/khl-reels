@@ -1,0 +1,144 @@
+{
+  "day": "2026-12-06",
+  "madeAt": "2026-12-06T09:02:32+03:00",
+  "model": {
+    "K": 14,
+    "HOME": 15,
+    "CARRY": 0.5
+  },
+  "predictions": [
+    {
+      "gameId": 902343,
+      "time": "14:00",
+      "home": {
+        "id": 34,
+        "name": "Авангард",
+        "rating": 1549
+      },
+      "away": {
+        "id": 54,
+        "name": "Амур",
+        "rating": 1491
+      },
+      "favorite": "home",
+      "prob": 0.6,
+      "confident": true,
+      "goals": 4.4,
+      "leagueGoals": 5.2
+    },
+    {
+      "gameId": 902344,
+      "time": "14:30",
+      "home": {
+        "id": 198,
+        "name": "Барыс",
+        "rating": 1486
+      },
+      "away": {
+        "id": 7,
+        "name": "Спартак",
+        "rating": 1524
+      },
+      "favorite": "away",
+      "prob": 0.53,
+      "confident": false,
+      "goals": 5.5,
+      "leagueGoals": 5.2
+    },
+    {
+      "gameId": 902348,
+      "time": "14:30",
+      "home": {
+        "id": 38,
+        "name": "Салават Юлаев",
+        "rating": 1492
+      },
+      "away": {
+        "id": 56,
+        "name": "Северсталь",
+        "rating": 1542
+      },
+      "favorite": "away",
+      "prob": 0.55,
+      "confident": false,
+      "goals": 5.7,
+      "leagueGoals": 5.2
+    },
+    {
+      "gameId": 902342,
+      "time": "16:00",
+      "home": {
+        "id": 66,
+        "name": "Лада",
+        "rating": 1325
+      },
+      "away": {
+        "id": 2,
+        "name": "ЦСКА",
+        "rating": 1635
+      },
+      "favorite": "away",
+      "prob": 0.85,
+      "confident": true,
+      "goals": 5.1,
+      "leagueGoals": 5.2
+    },
+    {
+      "gameId": 902345,
+      "time": "17:00",
+      "home": {
+        "id": 53,
+        "name": "Ак Барс",
+        "rating": 1482
+      },
+      "away": {
+        "id": 719,
+        "name": "Динамо М",
+        "rating": 1553
+      },
+      "favorite": "away",
+      "prob": 0.58,
+      "confident": false,
+      "goals": 4.6,
+      "leagueGoals": 5.2
+    },
+    {
+      "gameId": 902347,
+      "time": "17:00",
+      "home": {
+        "id": 568,
+        "name": "Драконы",
+        "rating": 1440
+      },
+      "away": {
+        "id": 418,
+        "name": "Адмирал",
+        "rating": 1416
+      },
+      "favorite": "home",
+      "prob": 0.56,
+      "confident": false,
+      "goals": 6.1,
+      "leagueGoals": 5.2
+    },
+    {
+      "gameId": 902346,
+      "time": "17:10",
+      "home": {
+        "id": 207,
+        "name": "Динамо Мн",
+        "rating": 1500
+      },
+      "away": {
+        "id": 451,
+        "name": "ХК Сочи",
+        "rating": 1340
+      },
+      "favorite": "home",
+      "prob": 0.73,
+      "confident": true,
+      "goals": 5.3,
+      "leagueGoals": 5.2
+    }
+  ]
+}
