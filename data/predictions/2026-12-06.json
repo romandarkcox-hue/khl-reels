@@ -24,7 +24,13 @@
       "prob": 0.6,
       "confident": true,
       "goals": 4.4,
-      "leagueGoals": 5.2
+      "leagueGoals": 5.2,
+      "score": {
+        "home": 3,
+        "away": 2,
+        "ots": "SO"
+      },
+      "hit": true
     },
     {
       "gameId": 902344,
@@ -43,7 +49,13 @@
       "prob": 0.53,
       "confident": false,
       "goals": 5.5,
-      "leagueGoals": 5.2
+      "leagueGoals": 5.2,
+      "score": {
+        "home": 2,
+        "away": 5,
+        "ots": null
+      },
+      "hit": true
     },
     {
       "gameId": 902348,
@@ -62,7 +74,13 @@
       "prob": 0.55,
       "confident": false,
       "goals": 5.7,
-      "leagueGoals": 5.2
+      "leagueGoals": 5.2,
+      "score": {
+        "home": 3,
+        "away": 2,
+        "ots": null
+      },
+      "hit": false
     },
     {
       "gameId": 902342,
@@ -81,7 +99,13 @@
       "prob": 0.85,
       "confident": true,
       "goals": 5.1,
-      "leagueGoals": 5.2
+      "leagueGoals": 5.2,
+      "score": {
+        "home": 2,
+        "away": 3,
+        "ots": null
+      },
+      "hit": true
     },
     {
       "gameId": 902345,
@@ -100,7 +124,13 @@
       "prob": 0.58,
       "confident": false,
       "goals": 4.6,
-      "leagueGoals": 5.2
+      "leagueGoals": 5.2,
+      "score": {
+        "home": 0,
+        "away": 1,
+        "ots": null
+      },
+      "hit": true
     },
     {
       "gameId": 902347,
@@ -119,7 +149,13 @@
       "prob": 0.56,
       "confident": false,
       "goals": 6.1,
-      "leagueGoals": 5.2
+      "leagueGoals": 5.2,
+      "score": {
+        "home": 2,
+        "away": 5,
+        "ots": null
+      },
+      "hit": false
     },
     {
       "gameId": 902346,
@@ -138,7 +174,14 @@
       "prob": 0.73,
       "confident": true,
       "goals": 5.3,
-      "leagueGoals": 5.2
+      "leagueGoals": 5.2,
+      "score": {
+        "home": 2,
+        "away": 0,
+        "ots": null
+      },
+      "hit": true
     }
-  ]
+  ],
+  "checkedAt": "2026-12-06T20:12:34+03:00"
 }
